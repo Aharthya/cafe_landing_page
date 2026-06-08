@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Cafe & Restaurant</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-container">
+        <div class="cup-loader">
+            <div class="steam steam-1"></div>
+            <div class="steam steam-2"></div>
+            <div class="steam steam-3"></div>
+            <i class="fas fa-coffee cup-icon"></i>
+        </div>
+        <h2 class="loader-text">Brewing Perfection...</h2>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-mug-hot"></i> Luxe<span>Cafe</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home" class="nav-item">Home</a>
+                <a href="#about" class="nav-item">About Us</a>
+                <a href="#menu" class="nav-item">Menu</a>
+                <a href="#offers" class="nav-item">Special Offers</a>
+                <a href="#gallery" class="nav-item">Gallery</a>
+                <a href="#reviews" class="nav-item">Reviews</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero parallax">
+        <div id="particles-js"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Experience Premium Taste</h1>
+            <div class="typewriter-container">
+                <span id="typewriter"></span><span class="cursor">|</span>
+            </div>
+            <p class="hero-subtitle">Immerse yourself in a luxury dining and coffee experience.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Book a Table</a>
+                <a href="#menu" class="btn btn-secondary">Order Online</a>
+            </div>
+        </div>
+        <div class="floating-cup-container">
+            <img src="https://images.unsplash.com/photo-1572119865084-43c285814d63?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Floating Coffee Cup" class="floating-cup">
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Us</h2>
+                <p>A legacy of taste and elegance</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cafe Interior">
+                </div>
+                <div class="about-text glassmorphism">
+                    <h3>Where Every Cup Tells a Story</h3>
+                    <p>Welcome to LuxeCafe, where we blend the finest coffee beans with extraordinary culinary artistry. Our journey began 15 years ago with a simple mission: to create a sanctuary where flavors come alive and memories are made.</p>
+                    <p>Whether you're looking for a quiet morning espresso, a hearty lunch, or a cozy evening with friends, our meticulously crafted ambiance and world-class menu offer something truly special.</p>
+                    
+                    <div class="counters">
+                        <div class="counter-box">
+                            <i class="fas fa-users"></i>
+                            <span class="counter" data-target="10000">0</span><span>+</span>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="counter-box">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="counter" data-target="500">0</span><span>+</span>
+                            <p>Daily Orders</p>
+                        </div>
+                        <div class="counter-box">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span class="counter" data-target="15">0</span>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section-padding reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Menu</h2>
+                <p>Exquisite flavors crafted for you</p>
+            </div>
+            
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-filter="all">All</button>
+                <button class="tab-btn" data-filter="coffee">Coffee & Espresso</button>
+                <button class="tab-btn" data-filter="food">Food & Sandwiches</button>
+                <button class="tab-btn" data-filter="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Coffee & Espresso -->
+                <div class="menu-card glassmorphism item-coffee">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1517701550927-30cfcb64c624?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Espresso">
+                    </div>
+                    <div class="card-info">
+                        <h3>Classic Espresso</h3>
+                        <p>A highly concentrated, intensely flavored shot of pure coffee perfection.</p>
+                        <div class="card-footer">
+                            <span class="price">$3.50</span>
+                            <button class="btn-add"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card glassmorphism item-coffee">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Cappuccino">
+                    </div>
+                    <div class="card-info">
+                        <h3>Velvet Cappuccino</h3>
+                        <p>Equal parts espresso, steamed milk, and milk foam, dusted with cocoa.</p>
+                        <div class="card-footer">
+                            <span class="price">$4.50</span>
+                            <button class="btn-add"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card glassmorphism item-coffee">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Latte">
+                    </div>
+                    <div class="card-info">
+                        <h3>Caramel Latte</h3>
+                        <p>Smooth espresso combined with steamed milk and sweet caramel syrup.</p>
+                        <div class="card-footer">
+                            <span class="price">$5.00</span>
+                            <button class="btn-add"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food -->
+                <div class="menu-card glassmorphism item-food">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Sandwich">
+                    </div>
+                    <div class="card-info">
+                        <h3>Artisan Sandwich</h3>
+                        <p>Fresh sourdough bread with roasted turkey, provolone, and pesto mayo.</p>
+                        <div class="card-footer">
+                            <span class="price">$8.50</span>
+                            <button class="btn-add"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card glassmorphism item-food">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Burger">
+                    </div>
+                    <div class="card-info">
+                        <h3>Gourmet Burger</h3>
+                        <p>Premium beef patty with aged cheddar, caramelized onions, and house sauce.</p>
+                        <div class="card-footer">
+                            <span class="price">$12.00</span>
+                            <button class="btn-add"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card glassmorphism item-food">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Pizza">
+                    </div>
+                    <div class="card-info">
+                        <h3>Wood-Fired Pizza</h3>
+                        <p>Authentic Neapolitan style pizza with fresh mozzarella and basil.</p>
+                        <div class="card-footer">
+                            <span class="price">$14.50</span>
+                            <button class="btn-add"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-card glassmorphism item-desserts">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Cheesecake">
+                    </div>
+                    <div class="card-info">
+                        <h3>NY Cheesecake</h3>
+                        <p>Classic dense and creamy cheesecake with a graham cracker crust.</p>
+                        <div class="card-footer">
+                            <span class="price">$6.50</span>
+                            <button class="btn-add"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card glassmorphism item-desserts">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60" alt="Brownie">
+                    </div>
+                    <div class="card-info">
+                        <h3>Fudge Brownie</h3>
+                        <p>Warm, gooey chocolate brownie served with vanilla bean ice cream.</p>
+                        <div class="card-footer">
+                            <span class="price">$5.50</span>
+                            <button class="btn-add"><i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Parallax Section -->
+    <section id="offers" class="special-offers parallax section-padding reveal">
+        <div class="parallax-overlay"></div>
+        <div class="container relative z-index-1">
+            <div class="offers-content glassmorphism">
+                <h2>Weekend Brunch Special</h2>
+                <p>Join us this weekend for an exclusive brunch experience. Get 20% off all brunch items and complimentary bottomless coffee!</p>
+                <div class="offer-timer">
+                    <div class="time-box">
+                        <span id="days">02</span>
+                        <p>Days</p>
+                    </div>
+                    <div class="time-box">
+                        <span id="hours">14</span>
+                        <p>Hours</p>
+                    </div>
+                    <div class="time-box">
+                        <span id="mins">35</span>
+                        <p>Mins</p>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary mt-4">Reserve Your Spot</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section-padding reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Gallery</h2>
+                <p>Visual taste of our ambiance</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 1">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 2">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 3">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-150713375007c-444f6fb39f67?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 4">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 5">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Gallery 6">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section-padding reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Customer Reviews</h2>
+                <p>Don't just take our word for it</p>
+            </div>
+            <div class="slider-container">
+                <div class="slider" id="testimonial-slider">
+                    <!-- Slide 1 -->
+                    <div class="slide glassmorphism">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Absolutely the best coffee and ambiance in the city. Their artisan sandwiches are to die for, and the service is always impeccable!"</p>
+                        <div class="reviewer">
+                            <img src="https://ui-avatars.com/api/?name=Emma+Wilson&background=c4a484&color=fff" alt="User">
+                            <div>
+                                <h4>Emma Wilson</h4>
+                                <span>Food Blogger</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="slide glassmorphism">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="review-text">"A fantastic spot for Sunday brunch. The wood-fired pizza blew my mind. The aesthetic is stunning, and the dark mode toggle on their website is a nice touch!"</p>
+                        <div class="reviewer">
+                            <img src="https://ui-avatars.com/api/?name=James+Carter&background=6f4e37&color=fff" alt="User">
+                            <div>
+                                <h4>James Carter</h4>
+                                <span>Local Guide</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="slide glassmorphism">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"My favorite place to work remotely. Great Wi-Fi, perfect lighting, and the caramel lattes keep me productive all day long."</p>
+                        <div class="reviewer">
+                            <img src="https://ui-avatars.com/api/?name=Sophia+Lee&background=f5f5dc&color=000" alt="User">
+                            <div>
+                                <h4>Sophia Lee</h4>
+                                <span>Freelance Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact & Bookings</h2>
+                <p>We'd love to hear from you</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info glassmorphism">
+                    <h3>Get in Touch</h3>
+                    <p>Have questions or want to reserve a table? Reach out to us!</p>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>123 Coffee Avenue, New York, NY 10012</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@luxecafe.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Mon - Fri: 7:00 AM - 10:00 PM<br>Sat - Sun: 8:00 AM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form glassmorphism">
+                    <form id="booking-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder="Your Email">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <select id="guests">
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5+">5+ People</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Special Requests (Optional)"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Confirm Booking</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map Placeholder -->
+            <div class="map-placeholder glassmorphism mt-4">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1690000000000!5m2!1sen!2s" width="100%" height="400" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#home" class="logo text-white">
+                        <i class="fas fa-mug-hot"></i> Luxe<span>Cafe</span>
+                    </a>
+                    <p class="mt-2">Elevating your coffee and dining experience since 2011. Taste the luxury in every bite.</p>
+                    <div class="social-links mt-2">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#offers">Offers</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for exclusive deals and updates.</p>
+                    <form class="newsletter-form mt-2">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeCafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
